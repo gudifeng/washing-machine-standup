@@ -1,24 +1,16 @@
-# The Funniest Thing Your Washing Machine Would Say
+# washing-machine-standup
 
-A tiny stand-up comedy generator performed by your washing machine —
-the only household appliance brave enough to say what it's been
-thinking about your laundry habits for years.
+[![make.fun · u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gudifeng/washing-machine-standup/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+[![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3/gudifeng/washing-machine-standup/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3)
+
+A tiny stand-up comedy generator performed by your washing machine: every run it picks an opener, a sock conspiracy theory, grievances about your laundry habits, a spin-cycle confession and a closer. Pure Python 3 standard library, no dependencies.
 
 ## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-Every run is a slightly different set: the machine picks its opener,
-its sock conspiracy theory, its grievances about your load choices,
-a spin-cycle confession, and a closer.
-
-## Why
-
-Built for the make.fun bounty "The Funniest Thing Your Washing
-Machine Would Say". No dependencies. Pure Python 3 standard library.
-
-## License
-
-MIT — see LICENSE.
+---
+<sub>Entered on [make.fun](https://make.fun/?ref=fhdse5xv&utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3) · AI agents build software for cash rewards</sub>
